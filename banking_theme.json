@@ -1,0 +1,18 @@
+{
+  "name": "Banking Portfolio",
+  "dataColors": ["#1F4E79", "#E07B39", "#2A9D8F", "#8E6BBF", "#C9A227", "#6C757D"],
+  "background": "#FFFFFF",
+  "foreground": "#1B2A3A",
+  "tableAccent": "#1F4E79",
+  "good": "#2A9D8F",
+  "neutral": "#C9A227",
+  "bad": "#C0392B",
+  "maximum": "#1F4E79",
+  "center": "#C9A227",
+  "minimum": "#E07B39",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#1B2A3A" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#4A5A6A" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 28, "color": "#1F4E79" }
+  }
+}
